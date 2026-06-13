@@ -1,0 +1,26 @@
+*{
+    margin: 0%;
+    
+    padding: 0%;
+}
+.main{
+    background: url(imag/Pin\ by\ VelvetPhantom\ on\ Pins\ by\ you\ in\ 2026\ _\ Motivational\ photos\,\ Money.jfif) center/cover no-repeat;
+    box-shadow: 2px 2px 40px;
+}
+
+.in{
+    width: 40%;
+    border-radius: 9px;
+    border: none;
+    color: beige;
+    box-shadow: 1px 1px 5px chartreuse;
+    background: transparent;
+}
+.u4{
+    color: chartreuse;
+    font-size: 20px;
+}
+.ju{
+    height: 110vh;
+   padding-top: 15px;
+}
